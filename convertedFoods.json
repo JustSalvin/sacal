@@ -1,0 +1,5058 @@
+[
+  {
+    "id": "321358",
+    "name": "Hummus, commerciale",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 229,
+    "nutrition": {
+      "protein": 7.35,
+      "carbs": 14.9,
+      "fats": 17.1,
+      "sugars": 0.34,
+      "saturated_fats": 2.22,
+      "salt": 438
+    }
+  },
+  {
+    "id": "321360",
+    "name": "Pomodori, uva, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 27,
+    "nutrition": {
+      "protein": 0.83,
+      "carbs": 5.51,
+      "fats": 0.63,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 6
+    }
+  },
+  {
+    "id": "321611",
+    "name": "Fagioli, snap, verde, in scatola, confezione normale, solidi drenati",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 21,
+    "nutrition": {
+      "protein": 1.04,
+      "carbs": 4.11,
+      "fats": 0.39,
+      "sugars": 1.29,
+      "saturated_fats": 0,
+      "salt": 282
+    }
+  },
+  {
+    "id": "323121",
+    "name": "Francoforte, manzo, non riscaldato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 314,
+    "nutrition": {
+      "protein": 11.7,
+      "carbs": 2.89,
+      "fats": 28,
+      "sugars": 1.26,
+      "saturated_fats": 11.4,
+      "salt": 872
+    }
+  },
+  {
+    "id": "323294",
+    "name": "Noci, mandorle, arrostite a secco, con sale aggiunto",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 620,
+    "nutrition": {
+      "protein": 20.4,
+      "carbs": 16.2,
+      "fats": 57.8,
+      "sugars": 4.17,
+      "saturated_fats": 4.56,
+      "salt": 256
+    }
+  },
+  {
+    "id": "323505",
+    "name": "Kale, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 35,
+    "nutrition": {
+      "protein": 2.92,
+      "carbs": 4.42,
+      "fats": 1.49,
+      "sugars": 0.8,
+      "saturated_fats": 0,
+      "salt": 53
+    }
+  },
+  {
+    "id": "323604",
+    "name": "Uovo, intero, crudo, congelato, pastorizzato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 150,
+    "nutrition": {
+      "protein": 12.3,
+      "carbs": 0.91,
+      "fats": 10.3,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 121
+    }
+  },
+  {
+    "id": "323697",
+    "name": "Uovo, bianco, crudo, congelato, pastorizzato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 48,
+    "nutrition": {
+      "protein": 10.1,
+      "carbs": 0.74,
+      "fats": 0.16,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 144
+    }
+  },
+  {
+    "id": "323793",
+    "name": "Uovo, bianco, essiccato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 376,
+    "nutrition": {
+      "protein": 79.9,
+      "carbs": 6.02,
+      "fats": 0.65,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 1250
+    }
+  },
+  {
+    "id": "324317",
+    "name": "Anelli di cipolla, impanato, pari fritti, congelati, preparati, riscaldati in forno",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 288,
+    "nutrition": {
+      "protein": 4.52,
+      "carbs": 36.3,
+      "fats": 14.4,
+      "sugars": 4.5,
+      "saturated_fats": 2.15,
+      "salt": 374
+    }
+  },
+  {
+    "id": "324653",
+    "name": "Sottaceti, cetriolo, aneto o aneto kosher",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 12,
+    "nutrition": {
+      "protein": 0.48,
+      "carbs": 1.99,
+      "fats": 0.43,
+      "sugars": 1.28,
+      "saturated_fats": 0,
+      "salt": 808
+    }
+  },
+  {
+    "id": "325036",
+    "name": "Formaggio, parmigiano, grattugiato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 421,
+    "nutrition": {
+      "protein": 29.6,
+      "carbs": 12.4,
+      "fats": 28,
+      "sugars": 0.07,
+      "saturated_fats": 15.5,
+      "salt": 1750
+    }
+  },
+  {
+    "id": "325198",
+    "name": "Formaggio, processo pastorizzato, americano, vitamina D fortificato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 366,
+    "nutrition": {
+      "protein": 18,
+      "carbs": 5.27,
+      "fats": 30.6,
+      "sugars": 2.63,
+      "saturated_fats": 18.1,
+      "salt": 1660
+    }
+  },
+  {
+    "id": "325287",
+    "name": "Succo di pompelmo, bianco, in scatola o imbottigliato, non zuccherato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 37,
+    "nutrition": {
+      "protein": 0.55,
+      "carbs": 7.59,
+      "fats": 0.7,
+      "sugars": 7.72,
+      "saturated_fats": 0,
+      "salt": 1
+    }
+  },
+  {
+    "id": "325430",
+    "name": "Pesche, giallo, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 42,
+    "nutrition": {
+      "protein": 0.91,
+      "carbs": 10.1,
+      "fats": 0.27,
+      "sugars": 8.39,
+      "saturated_fats": 0,
+      "salt": 13
+    }
+  },
+  {
+    "id": "325524",
+    "name": "Semi, chicchi di semi di girasole, arrostiti a secco, con sale aggiunto",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 612,
+    "nutrition": {
+      "protein": 21,
+      "carbs": 17.1,
+      "fats": 56.1,
+      "sugars": 3.14,
+      "saturated_fats": 5.36,
+      "salt": 532
+    }
+  },
+  {
+    "id": "325871",
+    "name": "Pane, bianco, preparato commercialmente",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 270,
+    "nutrition": {
+      "protein": 9.43,
+      "carbs": 49.2,
+      "fats": 3.59,
+      "sugars": 5.34,
+      "saturated_fats": 0.821,
+      "salt": 477
+    }
+  },
+  {
+    "id": "326196",
+    "name": "Cavolo, congelato, cotto, bollito, drenato, senza sale",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 36,
+    "nutrition": {
+      "protein": 2.94,
+      "carbs": 5.3,
+      "fats": 1.21,
+      "sugars": 1.12,
+      "saturated_fats": 0,
+      "salt": 16
+    }
+  },
+  {
+    "id": "326698",
+    "name": "Senape, preparato, giallo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 61,
+    "nutrition": {
+      "protein": 4.25,
+      "carbs": 5.3,
+      "fats": 3.38,
+      "sugars": 1.42,
+      "saturated_fats": 0.252,
+      "salt": 1100
+    }
+  },
+  {
+    "id": "327046",
+    "name": "Kiwifruit, verde, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 58,
+    "nutrition": {
+      "protein": 1.06,
+      "carbs": 14,
+      "fats": 0.44,
+      "sugars": 8.99,
+      "saturated_fats": 0,
+      "salt": 5
+    }
+  },
+  {
+    "id": "327357",
+    "name": "Nettarine, crude",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 39,
+    "nutrition": {
+      "protein": 1.06,
+      "carbs": 9.18,
+      "fats": 0.28,
+      "sugars": 7.89,
+      "saturated_fats": 0,
+      "salt": 13
+    }
+  },
+  {
+    "id": "328637",
+    "name": "Formaggio, cheddar",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 408,
+    "nutrition": {
+      "protein": 23.3,
+      "carbs": 2.44,
+      "fats": 34,
+      "sugars": 0.33,
+      "saturated_fats": 19.2,
+      "salt": 654
+    }
+  },
+  {
+    "id": "328841",
+    "name": "Formaggio, cottage, a basso contenuto di grassi, 2% di grafa",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 84,
+    "nutrition": {
+      "protein": 11,
+      "carbs": 4.31,
+      "fats": 2.3,
+      "sugars": 4.1,
+      "saturated_fats": 1.26,
+      "salt": 321
+    }
+  },
+  {
+    "id": "329370",
+    "name": "Formaggio, mozzarella, bassa umidità, part-skim",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 298,
+    "nutrition": {
+      "protein": 23.7,
+      "carbs": 4.44,
+      "fats": 20.4,
+      "sugars": 1.81,
+      "saturated_fats": 11.7,
+      "salt": 699
+    }
+  },
+  {
+    "id": "329490",
+    "name": "Uovo, intero, essiccato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 575,
+    "nutrition": {
+      "protein": 48.1,
+      "carbs": 1.87,
+      "fats": 39.8,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 485
+    }
+  },
+  {
+    "id": "329596",
+    "name": "Uovo, tuorlo, crudo, congelato, pastorizzato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 296,
+    "nutrition": {
+      "protein": 15.6,
+      "carbs": 0.59,
+      "fats": 25.1,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 66
+    }
+  },
+  {
+    "id": "329716",
+    "name": "Uovo, tuorlo, essiccato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 654,
+    "nutrition": {
+      "protein": 34.2,
+      "carbs": 1.07,
+      "fats": 55.5,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 149
+    }
+  },
+  {
+    "id": "330137",
+    "name": "Yogurt, greco, semplice, non grasso",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 61,
+    "nutrition": {
+      "protein": 10.3,
+      "carbs": 3.64,
+      "fats": 0.37,
+      "sugars": 3.27,
+      "saturated_fats": 0.108,
+      "salt": 36
+    }
+  },
+  {
+    "id": "330415",
+    "name": "Yogurt, greco, fragola, non grasso",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 83,
+    "nutrition": {
+      "protein": 8.06,
+      "carbs": 12.2,
+      "fats": 0.15,
+      "sugars": 11.5,
+      "saturated_fats": 0.103,
+      "salt": 32
+    }
+  },
+  {
+    "id": "330458",
+    "name": "Olio, cocco",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "ml",
+    "calories": 833,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0.84,
+      "fats": 99.1,
+      "sugars": 0,
+      "saturated_fats": 82.5,
+      "salt": 0
+    }
+  },
+  {
+    "id": "331897",
+    "name": "Pollo, grigliatrici o friggitrici, bacchetta, solo carne, cotto, brasato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 156,
+    "nutrition": {
+      "protein": 23.9,
+      "carbs": 0,
+      "fats": 5.95,
+      "sugars": 0,
+      "saturated_fats": 1.6,
+      "salt": 117
+    }
+  },
+  {
+    "id": "331960",
+    "name": "Pollo, griglia o friggitrici, seno, senza pelle, disossata, solo carne, cotta, brasata",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 166,
+    "nutrition": {
+      "protein": 32.1,
+      "carbs": 0,
+      "fats": 3.24,
+      "sugars": 0,
+      "saturated_fats": 1.01,
+      "salt": 47
+    }
+  },
+  {
+    "id": "332282",
+    "name": "Salsa, pasta, spaghetti/marinara, pronto per il servizio",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 45,
+    "nutrition": {
+      "protein": 1.41,
+      "carbs": 8.05,
+      "fats": 1.48,
+      "sugars": 5.5,
+      "saturated_fats": 0.17,
+      "salt": 419
+    }
+  },
+  {
+    "id": "332397",
+    "name": "Prosciutto, affettato, preconfezione, carne per gastronomia (96%senza grassi, acqua aggiunta)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 106,
+    "nutrition": {
+      "protein": 16.7,
+      "carbs": 0.27,
+      "fats": 3.73,
+      "sugars": 0,
+      "saturated_fats": 1.12,
+      "salt": 1040
+    }
+  },
+  {
+    "id": "332791",
+    "name": "Olive, verde, manzanilla, ripieni di pimiento",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 130,
+    "nutrition": {
+      "protein": 1.15,
+      "carbs": 4.96,
+      "fats": 12.9,
+      "sugars": 0,
+      "saturated_fats": 2.3,
+      "salt": 1620
+    }
+  },
+  {
+    "id": "333008",
+    "name": "Biscotti, farina d'avena, morbida, con uvetta",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 430,
+    "nutrition": {
+      "protein": 5.79,
+      "carbs": 69.6,
+      "fats": 14.3,
+      "sugars": 34.8,
+      "saturated_fats": 4.78,
+      "salt": 314
+    }
+  },
+  {
+    "id": "333281",
+    "name": "Pomodori, in scatola, rosso, maturo, a dadini",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 18,
+    "nutrition": {
+      "protein": 0.84,
+      "carbs": 3.32,
+      "fats": 0.5,
+      "sugars": 2.99,
+      "saturated_fats": 0,
+      "salt": 125
+    }
+  },
+  {
+    "id": "333374",
+    "name": "Fish, Haddock, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 74,
+    "nutrition": {
+      "protein": 16.3,
+      "carbs": 0,
+      "fats": 0.45,
+      "sugars": 0,
+      "saturated_fats": 0.093,
+      "salt": 213
+    }
+  },
+  {
+    "id": "333476",
+    "name": "Pesce, Pollock, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 56,
+    "nutrition": {
+      "protein": 12.3,
+      "carbs": 0,
+      "fats": 0.41,
+      "sugars": 0,
+      "saturated_fats": 0.128,
+      "salt": 333
+    }
+  },
+  {
+    "id": "334194",
+    "name": "Pesce, tonno, luce, in scatola in acqua, solidi drenati",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 90,
+    "nutrition": {
+      "protein": 19,
+      "carbs": 0.08,
+      "fats": 0.94,
+      "sugars": 0,
+      "saturated_fats": 0.224,
+      "salt": 219
+    }
+  },
+  {
+    "id": "334536",
+    "name": "Ristorante, riso cinese, fritto, senza carne",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 174,
+    "nutrition": {
+      "protein": 3.84,
+      "carbs": 32.5,
+      "fats": 3.19,
+      "sugars": 0.62,
+      "saturated_fats": 0.493,
+      "salt": 361
+    }
+  },
+  {
+    "id": "334628",
+    "name": "Ristorante, latino, tamale, maiale",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 174,
+    "nutrition": {
+      "protein": 7.38,
+      "carbs": 15.8,
+      "fats": 9.04,
+      "sugars": 0.46,
+      "saturated_fats": 2.69,
+      "salt": 473
+    }
+  },
+  {
+    "id": "334720",
+    "name": "Ristorante, latino, pupusas con frijoles (pupusas, bean)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 229,
+    "nutrition": {
+      "protein": 5.59,
+      "carbs": 31.5,
+      "fats": 9.01,
+      "sugars": 1.3,
+      "saturated_fats": 2.19,
+      "salt": 305
+    }
+  },
+  {
+    "id": "335240",
+    "name": "Pane, grano intero, preparato commerciale",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 254,
+    "nutrition": {
+      "protein": 12.3,
+      "carbs": 43.1,
+      "fats": 3.55,
+      "sugars": 4.41,
+      "saturated_fats": 0.732,
+      "salt": 450
+    }
+  },
+  {
+    "id": "746758",
+    "name": "Carne di manzo, lombo, arrosto di filetto, solo magre separabile, disossati, tagliati a 0 \"grassi, seleziona, cotto, arrostito",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 176,
+    "nutrition": {
+      "protein": 27.7,
+      "carbs": 0,
+      "fats": 6.36,
+      "sugars": 0,
+      "saturated_fats": 2.47,
+      "salt": 54
+    }
+  },
+  {
+    "id": "746759",
+    "name": "Carne di manzo, lombata, bistecca al lombo superiore, disossata, labbro-on, solo magra separabile, tagliato a 1/8 \"grasso, scelta, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 155,
+    "nutrition": {
+      "protein": 22.8,
+      "carbs": 0,
+      "fats": 6.39,
+      "sugars": 0,
+      "saturated_fats": 2.56,
+      "salt": 45
+    }
+  },
+  {
+    "id": "746760",
+    "name": "Manzo, rotondo, occhio di arrosto rotondo, solo disossato, separabile, tagliato a 0 \"grassi, seleziona, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 122,
+    "nutrition": {
+      "protein": 23.4,
+      "carbs": 0,
+      "fats": 2.48,
+      "sugars": 0,
+      "saturated_fats": 0.953,
+      "salt": 50
+    }
+  },
+  {
+    "id": "746761",
+    "name": "Manzo, arrosto rotondo rotondo, solo disossato, separabile solo, tagliato a 0 \"grassi, seleziona, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 123,
+    "nutrition": {
+      "protein": 23.7,
+      "carbs": 0,
+      "fats": 2.41,
+      "sugars": 0,
+      "saturated_fats": 0.924,
+      "salt": 55
+    }
+  },
+  {
+    "id": "746762",
+    "name": "Carne di manzo, lomba corta, bistecca di porterhouse, solo magra separabile, tagliata a 1/8 \"grasso, seleziona, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 145,
+    "nutrition": {
+      "protein": 22.7,
+      "carbs": 0,
+      "fats": 5.32,
+      "sugars": 0,
+      "saturated_fats": 2.07,
+      "salt": 43
+    }
+  },
+  {
+    "id": "746763",
+    "name": "Carne di manzo, lombo corto, bistecca a T-osso, ossa, solo magra separabile, tagliata a 1/8 \"grasso, scelta, cotta, grigliata",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 219,
+    "nutrition": {
+      "protein": 27.3,
+      "carbs": 0,
+      "fats": 11.4,
+      "sugars": 0,
+      "saturated_fats": 4.68,
+      "salt": 67
+    }
+  },
+  {
+    "id": "746764",
+    "name": "Carote, congelate, impreparate",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 37,
+    "nutrition": {
+      "protein": 0.81,
+      "carbs": 7.92,
+      "fats": 0.47,
+      "sugars": 4.2,
+      "saturated_fats": 0,
+      "salt": 66
+    }
+  },
+  {
+    "id": "746765",
+    "name": "Formaggio, bianco secco, Queso seco",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 326,
+    "nutrition": {
+      "protein": 24.5,
+      "carbs": 2.07,
+      "fats": 24.3,
+      "sugars": 0.43,
+      "saturated_fats": 13.7,
+      "salt": 1810
+    }
+  },
+  {
+    "id": "746766",
+    "name": "Formaggio, ricotta, latte intero",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 157,
+    "nutrition": {
+      "protein": 7.81,
+      "carbs": 6.86,
+      "fats": 11,
+      "sugars": 0,
+      "saturated_fats": 6.97,
+      "salt": 105
+    }
+  },
+  {
+    "id": "746767",
+    "name": "Formaggio, svizzero",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 393,
+    "nutrition": {
+      "protein": 27,
+      "carbs": 1.44,
+      "fats": 31,
+      "sugars": 0,
+      "saturated_fats": 18.2,
+      "salt": 185
+    }
+  },
+  {
+    "id": "746768",
+    "name": "Fichi, essiccati, crudi",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 249,
+    "nutrition": {
+      "protein": 3.3,
+      "carbs": 63.9,
+      "fats": 0.92,
+      "sugars": 47.9,
+      "saturated_fats": 0,
+      "salt": 10
+    }
+  },
+  {
+    "id": "746769",
+    "name": "Lattuga, cos o romana, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 17,
+    "nutrition": {
+      "protein": 1.24,
+      "carbs": 3.24,
+      "fats": 0.26,
+      "sugars": 1.19,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "746770",
+    "name": "Meloni, melone, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 34,
+    "nutrition": {
+      "protein": 0.82,
+      "carbs": 8.16,
+      "fats": 0.18,
+      "sugars": 7.88,
+      "saturated_fats": 0,
+      "salt": 30
+    }
+  },
+  {
+    "id": "746771",
+    "name": "Arance, crude, nave",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 47,
+    "nutrition": {
+      "protein": 0.91,
+      "carbs": 11.8,
+      "fats": 0.15,
+      "sugars": 8.57,
+      "saturated_fats": 0,
+      "salt": 9
+    }
+  },
+  {
+    "id": "746772",
+    "name": "Latte, a basso contenuto di grassi, liquido, grasso di latte all'1%, con vitamina A aggiunta e vitamina D",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 43,
+    "nutrition": {
+      "protein": 3.38,
+      "carbs": 5.18,
+      "fats": 0.95,
+      "sugars": 4.96,
+      "saturated_fats": 0.568,
+      "salt": 39
+    }
+  },
+  {
+    "id": "746773",
+    "name": "Pere, Raw, Bartlett",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 57,
+    "nutrition": {
+      "protein": 0.38,
+      "carbs": 15.1,
+      "fats": 0.16,
+      "sugars": 9.69,
+      "saturated_fats": 0,
+      "salt": 7
+    }
+  },
+  {
+    "id": "746774",
+    "name": "Ristorante, cinese, maiale dolce e acido",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 260,
+    "nutrition": {
+      "protein": 8.88,
+      "carbs": 25.5,
+      "fats": 13.6,
+      "sugars": 10.3,
+      "saturated_fats": 2.68,
+      "salt": 304
+    }
+  },
+  {
+    "id": "746775",
+    "name": "Sale, tavolo, iodizzato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0,
+      "fats": 0,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 38700
+    }
+  },
+  {
+    "id": "746776",
+    "name": "Latte, non grasso, liquido, con aggiunta di vitamina A e vitamina D (grasso senza grassi o scrematura)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 34,
+    "nutrition": {
+      "protein": 3.43,
+      "carbs": 4.92,
+      "fats": 0.08,
+      "sugars": 5.05,
+      "saturated_fats": 0.049,
+      "salt": 41
+    }
+  },
+  {
+    "id": "746777",
+    "name": "Salsa, salsa, pronta per il servizio",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 29,
+    "nutrition": {
+      "protein": 1.44,
+      "carbs": 6.74,
+      "fats": 0.19,
+      "sugars": 3.81,
+      "saturated_fats": 0,
+      "salt": 656
+    }
+  },
+  {
+    "id": "746778",
+    "name": "Latte, grasso ridotto, liquido, grasso di latte al 2%, con aggiunta di vitamina A e vitamina D",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 50,
+    "nutrition": {
+      "protein": 3.36,
+      "carbs": 4.9,
+      "fats": 1.9,
+      "sugars": 4.89,
+      "saturated_fats": 1.11,
+      "salt": 39
+    }
+  },
+  {
+    "id": "746779",
+    "name": "Salsiccia, salsiccia per la colazione, manzo, precotto, impreparato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 328,
+    "nutrition": {
+      "protein": 13.3,
+      "carbs": 3.37,
+      "fats": 28.7,
+      "sugars": 1,
+      "saturated_fats": 11.3,
+      "salt": 866
+    }
+  },
+  {
+    "id": "746780",
+    "name": "Salsiccia, italiano, maiale, mite, cotto, fritto in padella",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 322,
+    "nutrition": {
+      "protein": 18.2,
+      "carbs": 2.15,
+      "fats": 26.2,
+      "sugars": 1.46,
+      "saturated_fats": 9.15,
+      "salt": 766
+    }
+  },
+  {
+    "id": "746781",
+    "name": "Salsiccia, maiale, chorizo, in pezzi o macinata, cotto, fritto in padella",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 346,
+    "nutrition": {
+      "protein": 19.3,
+      "carbs": 2.63,
+      "fats": 28.1,
+      "sugars": 0,
+      "saturated_fats": 9.45,
+      "salt": 983
+    }
+  },
+  {
+    "id": "746782",
+    "name": "Latte, intero, 3,25% di grasso per latte, con vitamina D aggiunta",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 60,
+    "nutrition": {
+      "protein": 3.27,
+      "carbs": 4.63,
+      "fats": 3.2,
+      "sugars": 4.81,
+      "saturated_fats": 1.86,
+      "salt": 38
+    }
+  },
+  {
+    "id": "746783",
+    "name": "Salsiccia, tacchino, collegamenti per la colazione, lieve, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 169,
+    "nutrition": {
+      "protein": 16.7,
+      "carbs": 0.93,
+      "fats": 10.4,
+      "sugars": 0,
+      "saturated_fats": 2.53,
+      "salt": 599
+    }
+  },
+  {
+    "id": "746784",
+    "name": "Zuccheri, granulati",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 385,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 99.6,
+      "fats": 0.32,
+      "sugars": 99.8,
+      "saturated_fats": 0,
+      "salt": 1
+    }
+  },
+  {
+    "id": "746785",
+    "name": "Tacchino macinato, 93% magro, 7% di grasso, briciole in padella",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 220,
+    "nutrition": {
+      "protein": 27.1,
+      "carbs": 0,
+      "fats": 11.6,
+      "sugars": 0,
+      "saturated_fats": 2.97,
+      "salt": 90
+    }
+  },
+  {
+    "id": "746952",
+    "name": "Prosciutto, affettato, ristorante",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 121,
+    "nutrition": {
+      "protein": 19.6,
+      "carbs": 2.36,
+      "fats": 3.68,
+      "sugars": 2.2,
+      "saturated_fats": 1.25,
+      "salt": 1030
+    }
+  },
+  {
+    "id": "747429",
+    "name": "Formaggio, americano, ristorante",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 375,
+    "nutrition": {
+      "protein": 17.5,
+      "carbs": 6.35,
+      "fats": 31.1,
+      "sugars": 3.76,
+      "saturated_fats": 17.7,
+      "salt": 1600
+    }
+  },
+  {
+    "id": "747430",
+    "name": "Fagioli, secco, rosso medio (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 25.5,
+      "carbs": 0,
+      "fats": 1.04,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747431",
+    "name": "Fagioli, asciutto, rosso (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 21.3,
+      "carbs": 0,
+      "fats": 1.16,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747432",
+    "name": "Fagioli, asciutto, Flor de Mayo (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 23.3,
+      "carbs": 0,
+      "fats": 0.86,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747433",
+    "name": "Fagioli, asciutto, marrone (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 25.6,
+      "carbs": 0,
+      "fats": 1.12,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747434",
+    "name": "Fagioli, asciutto, marrone chiaro (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 26.8,
+      "carbs": 0,
+      "fats": 1.14,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747435",
+    "name": "Fagioli, asciutti, abbronzatura leggera (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 24.6,
+      "carbs": 0,
+      "fats": 1.28,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747436",
+    "name": "Fagioli, asciutto, carioca (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 25.2,
+      "carbs": 0,
+      "fats": 1.44,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747437",
+    "name": "Fagioli, asciutto, mirtillo (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 24.4,
+      "carbs": 0,
+      "fats": 1.23,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747438",
+    "name": "Fagioli, rene asciutto, rosso chiaro (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 25,
+      "carbs": 0,
+      "fats": 1.03,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747439",
+    "name": "Fagioli, asciutto, rosa (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 23.4,
+      "carbs": 0,
+      "fats": 1.2,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747440",
+    "name": "Fagioli, rene secco e rosso scuro (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 25.9,
+      "carbs": 0,
+      "fats": 1.31,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747441",
+    "name": "Fagioli, asciutto, marina (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 24.1,
+      "carbs": 0,
+      "fats": 1.51,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747442",
+    "name": "Fagioli, asciutto, piccolo bianco (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 24.5,
+      "carbs": 0,
+      "fats": 1.32,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747443",
+    "name": "Fagioli, asciutto, piccolo rosso (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 23.5,
+      "carbs": 0,
+      "fats": 1.28,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747444",
+    "name": "Fagioli, asciutto, nero (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 24.4,
+      "carbs": 0,
+      "fats": 1.45,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747445",
+    "name": "Fagioli, asciutto, pinto (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 23.7,
+      "carbs": 0,
+      "fats": 1.24,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747446",
+    "name": "Fagioli, asciutto, grande nord (0% di umidità)",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 24.7,
+      "carbs": 0,
+      "fats": 1.24,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "747447",
+    "name": "Broccoli, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 31,
+    "nutrition": {
+      "protein": 2.57,
+      "carbs": 6.27,
+      "fats": 0.34,
+      "sugars": 1.4,
+      "saturated_fats": 0.039,
+      "salt": 36
+    }
+  },
+  {
+    "id": "747693",
+    "name": "Ketchup, ristorante",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 117,
+    "nutrition": {
+      "protein": 1.11,
+      "carbs": 26.8,
+      "fats": 0.55,
+      "sugars": 21.8,
+      "saturated_fats": 0,
+      "salt": 949
+    }
+  },
+  {
+    "id": "747997",
+    "name": "Uova, grado A, grande, bianco d'uovo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 55,
+    "nutrition": {
+      "protein": 10.7,
+      "carbs": 2.36,
+      "fats": 0,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "748236",
+    "name": "Uova, grado A, grande, tuorlo d'uovo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 334,
+    "nutrition": {
+      "protein": 16.2,
+      "carbs": 1.02,
+      "fats": 28.8,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "748278",
+    "name": "Olio, canola",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "ml",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0,
+      "fats": 0,
+      "sugars": 0,
+      "saturated_fats": 6.61,
+      "salt": 0
+    }
+  },
+  {
+    "id": "748323",
+    "name": "Olio, mais",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "ml",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0,
+      "fats": 0,
+      "sugars": 0,
+      "saturated_fats": 13.4,
+      "salt": 0
+    }
+  },
+  {
+    "id": "748366",
+    "name": "Olio, soia",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "ml",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0,
+      "fats": 0,
+      "sugars": 0,
+      "saturated_fats": 14.9,
+      "salt": 0
+    }
+  },
+  {
+    "id": "748608",
+    "name": "Olio, oliva, extra vergine",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "ml",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0,
+      "fats": 0,
+      "sugars": 0,
+      "saturated_fats": 15.4,
+      "salt": 0
+    }
+  },
+  {
+    "id": "748967",
+    "name": "Uova, grado A, grande, uovo intero",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 148,
+    "nutrition": {
+      "protein": 12.4,
+      "carbs": 0.96,
+      "fats": 9.96,
+      "sugars": 0.2,
+      "saturated_fats": 3.2,
+      "salt": 129
+    }
+  },
+  {
+    "id": "749420",
+    "name": "Carne di maiale, guarito, pancetta, cotta, ristorante",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 500,
+    "nutrition": {
+      "protein": 40.9,
+      "carbs": 2.1,
+      "fats": 36.5,
+      "sugars": 3.14,
+      "saturated_fats": 12.6,
+      "salt": 1830
+    }
+  },
+  {
+    "id": "789828",
+    "name": "Burro, bastone, non salato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0,
+      "fats": 81.5,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 10
+    }
+  },
+  {
+    "id": "789890",
+    "name": "Farina, grano, per tutti gli usi, arricchiti, sbiancati",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 366,
+    "nutrition": {
+      "protein": 10.9,
+      "carbs": 77.3,
+      "fats": 1.48,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 2
+    }
+  },
+  {
+    "id": "789951",
+    "name": "Farina, grano, per tutti gli usi, arricchiti, non sbiancati",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 358,
+    "nutrition": {
+      "protein": 13.1,
+      "carbs": 73.2,
+      "fats": 1.48,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 4
+    }
+  },
+  {
+    "id": "790018",
+    "name": "Farina, grano, per tutti gli usi, non arricchiti, non sbiancati",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 362,
+    "nutrition": {
+      "protein": 12,
+      "carbs": 74.6,
+      "fats": 1.7,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 2
+    }
+  },
+  {
+    "id": "790085",
+    "name": "Farina, grano integrale, non arricchita",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 370,
+    "nutrition": {
+      "protein": 15.1,
+      "carbs": 71.2,
+      "fats": 2.73,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 3
+    }
+  },
+  {
+    "id": "790146",
+    "name": "Farina, pane, bianco, arricchito, non sbiancato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 363,
+    "nutrition": {
+      "protein": 14.3,
+      "carbs": 72.8,
+      "fats": 1.65,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 3
+    }
+  },
+  {
+    "id": "790214",
+    "name": "Farina, riso, bianco, non arricchito",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 359,
+    "nutrition": {
+      "protein": 6.94,
+      "carbs": 79.8,
+      "fats": 1.3,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 5
+    }
+  },
+  {
+    "id": "790276",
+    "name": "Farina, mais, giallo, pasto sottile, arricchito",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 364,
+    "nutrition": {
+      "protein": 6.2,
+      "carbs": 80.8,
+      "fats": 1.74,
+      "sugars": 1.04,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "790508",
+    "name": "Burro, bastone, salato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0,
+      "fats": 82.2,
+      "sugars": 0.58,
+      "saturated_fats": 45.6,
+      "salt": 524
+    }
+  },
+  {
+    "id": "790577",
+    "name": "Cipolle, rosso, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 44,
+    "nutrition": {
+      "protein": 0.94,
+      "carbs": 9.93,
+      "fats": 0.1,
+      "sugars": 5.76,
+      "saturated_fats": 0,
+      "salt": 1
+    }
+  },
+  {
+    "id": "790646",
+    "name": "Cipolle, giallo, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 38,
+    "nutrition": {
+      "protein": 0.83,
+      "carbs": 8.61,
+      "fats": 0.05,
+      "sugars": 5.82,
+      "saturated_fats": 0,
+      "salt": 1
+    }
+  },
+  {
+    "id": "1104647",
+    "name": "Aglio, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 143,
+    "nutrition": {
+      "protein": 6.62,
+      "carbs": 28.2,
+      "fats": 0.38,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "1104705",
+    "name": "Farina, soia, sgrassata",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 366,
+    "nutrition": {
+      "protein": 51.1,
+      "carbs": 32.9,
+      "fats": 3.33,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 2
+    }
+  },
+  {
+    "id": "1104766",
+    "name": "Farina, soia, grasso",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 452,
+    "nutrition": {
+      "protein": 38.6,
+      "carbs": 27.9,
+      "fats": 20.7,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 2
+    }
+  },
+  {
+    "id": "1104812",
+    "name": "Farina, riso, marrone",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 365,
+    "nutrition": {
+      "protein": 7.19,
+      "carbs": 75.5,
+      "fats": 3.85,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 1
+    }
+  },
+  {
+    "id": "1104867",
+    "name": "Farina, riso, glutinoso",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 358,
+    "nutrition": {
+      "protein": 6.69,
+      "carbs": 80.1,
+      "fats": 1.16,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 6
+    }
+  },
+  {
+    "id": "1104913",
+    "name": "Farina, pasticceria, non arricchita, non sbiancata",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 358,
+    "nutrition": {
+      "protein": 8.75,
+      "carbs": 77.2,
+      "fats": 1.64,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 1
+    }
+  },
+  {
+    "id": "1104962",
+    "name": "Cipolle, bianche, crude",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 35,
+    "nutrition": {
+      "protein": 0.89,
+      "carbs": 7.68,
+      "fats": 0.13,
+      "sugars": 5.76,
+      "saturated_fats": 0,
+      "salt": 2
+    }
+  },
+  {
+    "id": "1105073",
+    "name": "Banane, troppo mature, crude",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 85,
+    "nutrition": {
+      "protein": 0.73,
+      "carbs": 20.1,
+      "fats": 0.22,
+      "sugars": 15.8,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "1105314",
+    "name": "Banane, mature e leggermente mature, crude",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 97,
+    "nutrition": {
+      "protein": 0.74,
+      "carbs": 23,
+      "fats": 0.29,
+      "sugars": 15.8,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "1750339",
+    "name": "Mele, deliziose rosse, con pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.188,
+      "carbs": 14.8,
+      "fats": 0.212,
+      "sugars": 12.2,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "1750340",
+    "name": "Mele, fuji, con pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.148,
+      "carbs": 15.7,
+      "fats": 0.162,
+      "sugars": 13.3,
+      "saturated_fats": 0,
+      "salt": 1.01
+    }
+  },
+  {
+    "id": "1750341",
+    "name": "Mele, gala, con pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.133,
+      "carbs": 14.8,
+      "fats": 0.15,
+      "sugars": 11.8,
+      "saturated_fats": 0,
+      "salt": 0.279
+    }
+  },
+  {
+    "id": "1750342",
+    "name": "Mele, Granny Smith, con pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.266,
+      "carbs": 14.1,
+      "fats": 0.138,
+      "sugars": 10.7,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "1750343",
+    "name": "Mele, honeycrisp, con pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.102,
+      "carbs": 14.7,
+      "fats": 0.1,
+      "sugars": 12.4,
+      "saturated_fats": 0,
+      "salt": 0.138
+    }
+  },
+  {
+    "id": "1750348",
+    "name": "Olio, arachidi",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "ml",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0,
+      "fats": 0,
+      "sugars": 0,
+      "saturated_fats": 16.2,
+      "salt": 0
+    }
+  },
+  {
+    "id": "1750349",
+    "name": "Olio, girasole",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "ml",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0,
+      "fats": 0,
+      "sugars": 0,
+      "saturated_fats": 8.99,
+      "salt": 0
+    }
+  },
+  {
+    "id": "1750350",
+    "name": "Olio, cartamo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "ml",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0,
+      "fats": 0,
+      "sugars": 0,
+      "saturated_fats": 7.65,
+      "salt": 0
+    }
+  },
+  {
+    "id": "1750351",
+    "name": "Olio, oliva, luce extra",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "ml",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 0,
+      "fats": 0,
+      "sugars": 0,
+      "saturated_fats": 15.8,
+      "salt": 0
+    }
+  },
+  {
+    "id": "1999626",
+    "name": "Fungo, Mane da leone",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.5,
+      "carbs": 7.59,
+      "fats": 0.256,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.336
+    }
+  },
+  {
+    "id": "1999627",
+    "name": "Fungo, ostrica",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.9,
+      "carbs": 6.94,
+      "fats": 0.188,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 1.13
+    }
+  },
+  {
+    "id": "1999628",
+    "name": "Fungo, shiitake",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.41,
+      "carbs": 8.17,
+      "fats": 0.195,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.936
+    }
+  },
+  {
+    "id": "1999629",
+    "name": "Fungo, bottone bianco",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.89,
+      "carbs": 4.08,
+      "fats": 0.371,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 6.44
+    }
+  },
+  {
+    "id": "1999630",
+    "name": "Latte di soia, non zuccherato, semplice e stabile",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 3.55,
+      "carbs": 1.29,
+      "fats": 2.12,
+      "sugars": 0.557,
+      "saturated_fats": 0.314,
+      "salt": 34.3
+    }
+  },
+  {
+    "id": "1999631",
+    "name": "Latte di mandorle, non zuccherato, semplice, scaffale",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.555,
+      "carbs": 0.337,
+      "fats": 1.22,
+      "sugars": 0,
+      "saturated_fats": 0.104,
+      "salt": 59.6
+    }
+  },
+  {
+    "id": "1999632",
+    "name": "Spinaci, piccola",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.85,
+      "carbs": 2.41,
+      "fats": 0.619,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 111
+    }
+  },
+  {
+    "id": "1999633",
+    "name": "Spinaci, maturo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.91,
+      "carbs": 2.64,
+      "fats": 0.604,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 107
+    }
+  },
+  {
+    "id": "1999634",
+    "name": "Pomodoro, Roma",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.696,
+      "carbs": 3.84,
+      "fats": 0.425,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2003586",
+    "name": "Farina, 00",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 11.4,
+      "carbs": 74.4,
+      "fats": 1.52,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2003587",
+    "name": "Farina, scritta, grano intero",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 14.5,
+      "carbs": 70.7,
+      "fats": 2.54,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2003588",
+    "name": "Farina, semola, ruvida e semi-ricupero",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 11.7,
+      "carbs": 73.8,
+      "fats": 1.6,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2003589",
+    "name": "Farina, semola, bene",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 13.3,
+      "carbs": 72,
+      "fats": 1.84,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.426
+    }
+  },
+  {
+    "id": "2003590",
+    "name": "Succo di mela, con aggiunta vitamina C, da concentrato, scaffale stabile",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.086,
+      "carbs": 11.4,
+      "fats": 0.286,
+      "sugars": 10.3,
+      "saturated_fats": 0,
+      "salt": 4.87
+    }
+  },
+  {
+    "id": "2003591",
+    "name": "Succo d'arancia, nessuna polpa, non fortificata, dal concentrato, refrigerato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.734,
+      "carbs": 10.3,
+      "fats": 0.325,
+      "sugars": 8.28,
+      "saturated_fats": 0,
+      "salt": 5.23
+    }
+  },
+  {
+    "id": "2003592",
+    "name": "Succo d'uva, viola, con vitamina C aggiunta, da concentrato, scaffale stabile",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.258,
+      "carbs": 15.6,
+      "fats": 0.288,
+      "sugars": 14,
+      "saturated_fats": 0,
+      "salt": 4.02
+    }
+  },
+  {
+    "id": "2003593",
+    "name": "Succo d'uva, bianco, con vitamina C aggiunta, da concentrato, scaffale stabile",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.094,
+      "carbs": 15.8,
+      "fats": 0.265,
+      "sugars": 14.4,
+      "saturated_fats": 0,
+      "salt": 7.19
+    }
+  },
+  {
+    "id": "2003594",
+    "name": "Succo di mirtillo, non fortificato, dal concentrato, shelf stabile",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0,
+      "carbs": 7.26,
+      "fats": 0.338,
+      "sugars": 3.41,
+      "saturated_fats": 0,
+      "salt": 6.34
+    }
+  },
+  {
+    "id": "2003595",
+    "name": "Succo di pompelmo, rosso, non fortificato, non da concentrato, refrigerato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.57,
+      "carbs": 9.1,
+      "fats": 0.267,
+      "sugars": 7.12,
+      "saturated_fats": 0,
+      "salt": 1.03
+    }
+  },
+  {
+    "id": "2003596",
+    "name": "Succo di pomodoro, con ingredienti aggiunti, da concentrato, scaffale stabile",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.859,
+      "carbs": 4.32,
+      "fats": 0.288,
+      "sugars": 2.57,
+      "saturated_fats": 0,
+      "salt": 236
+    }
+  },
+  {
+    "id": "2003597",
+    "name": "Succo d'arancia, nessuna polpa, non fortificata, non da concentrato, refrigerato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.812,
+      "carbs": 10,
+      "fats": 0.356,
+      "sugars": 8.08,
+      "saturated_fats": 0,
+      "salt": 0.075
+    }
+  },
+  {
+    "id": "2003598",
+    "name": "Fungo, Portabella",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.75,
+      "carbs": 4.66,
+      "fats": 0.312,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 5.31
+    }
+  },
+  {
+    "id": "2003599",
+    "name": "Mushroom, King Oyster",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.41,
+      "carbs": 8.5,
+      "fats": 0.308,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.771
+    }
+  },
+  {
+    "id": "2003600",
+    "name": "Mushroom, Enoki",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.42,
+      "carbs": 8.14,
+      "fats": 0.245,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.417
+    }
+  },
+  {
+    "id": "2003601",
+    "name": "Fungo, crimini",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 3.09,
+      "carbs": 4.01,
+      "fats": 0.197,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 4.57
+    }
+  },
+  {
+    "id": "2003602",
+    "name": "Fungo, Maitake",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.2,
+      "carbs": 6.6,
+      "fats": 0.265,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.345
+    }
+  },
+  {
+    "id": "2003603",
+    "name": "Fungo, faggio",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.18,
+      "carbs": 6.76,
+      "fats": 0.449,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.891
+    }
+  },
+  {
+    "id": "2003604",
+    "name": "Fungo, Pioppini",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 3.5,
+      "carbs": 5.76,
+      "fats": 0.24,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2257044",
+    "name": "Latte di soia, zucchero, semplice, refrigerato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.78,
+      "carbs": 3,
+      "fats": 1.96,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 39.4
+    }
+  },
+  {
+    "id": "2257045",
+    "name": "Latte di mandorle, non zuccherato, semplice, refrigerato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.656,
+      "carbs": 0.671,
+      "fats": 1.56,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 59.2
+    }
+  },
+  {
+    "id": "2257046",
+    "name": "Latte d'avena, non zuccherato, semplice, refrigerato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.797,
+      "carbs": 5.1,
+      "fats": 2.75,
+      "sugars": 2.32,
+      "saturated_fats": 0,
+      "salt": 42
+    }
+  },
+  {
+    "id": "2258586",
+    "name": "Carote, mature, crude",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.941,
+      "carbs": 10.3,
+      "fats": 0.351,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 86.6
+    }
+  },
+  {
+    "id": "2258587",
+    "name": "Carote, baby, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.805,
+      "carbs": 9.08,
+      "fats": 0.138,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 62.7
+    }
+  },
+  {
+    "id": "2258588",
+    "name": "Peperoni, campana, verde, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.715,
+      "carbs": 4.78,
+      "fats": 0.106,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2258589",
+    "name": "Peperoni, campana, giallo, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.819,
+      "carbs": 6.6,
+      "fats": 0.121,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2258590",
+    "name": "Peperoni, campana, rosso, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.896,
+      "carbs": 6.65,
+      "fats": 0.126,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2258591",
+    "name": "Peperoni, campana, arancione, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.882,
+      "carbs": 6.7,
+      "fats": 0.156,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2259792",
+    "name": "Latticello, a basso contenuto di grassi",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 3.46,
+      "carbs": 4.81,
+      "fats": 1.08,
+      "sugars": 0,
+      "saturated_fats": 0.552,
+      "salt": 92.5
+    }
+  },
+  {
+    "id": "2259793",
+    "name": "Yogurt, latte intero semplice",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 3.82,
+      "carbs": 5.57,
+      "fats": 4.48,
+      "sugars": 4.09,
+      "saturated_fats": 2.32,
+      "salt": 41.8
+    }
+  },
+  {
+    "id": "2259794",
+    "name": "Yogurt, greco, semplice, latte intero",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 8.78,
+      "carbs": 4.75,
+      "fats": 4.39,
+      "sugars": 3.25,
+      "saturated_fats": 2.39,
+      "salt": 33.8
+    }
+  },
+  {
+    "id": "2259795",
+    "name": "Formaggio, parmigiano, grattugiato, refrigerato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 30.1,
+      "carbs": 4.33,
+      "fats": 29.5,
+      "sugars": 0.638,
+      "saturated_fats": 17.2,
+      "salt": 1050
+    }
+  },
+  {
+    "id": "2259796",
+    "name": "Formaggio, feta, latte intero, sbriciolato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 19.7,
+      "carbs": 5.58,
+      "fats": 19.1,
+      "sugars": 1.63,
+      "saturated_fats": 11.2,
+      "salt": 1030
+    }
+  },
+  {
+    "id": "2261420",
+    "name": "Farina, mandorla",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 26.2,
+      "carbs": 16.2,
+      "fats": 50.2,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.894
+    }
+  },
+  {
+    "id": "2261421",
+    "name": "Farina, avena, grano intero",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 13.2,
+      "carbs": 69.9,
+      "fats": 6.31,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 3.62
+    }
+  },
+  {
+    "id": "2261422",
+    "name": "Farina, patate",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 8.11,
+      "carbs": 79.9,
+      "fats": 0.951,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 47.7
+    }
+  },
+  {
+    "id": "2262072",
+    "name": "Burro di arachidi, cremoso",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 24,
+      "carbs": 22.7,
+      "fats": 49.4,
+      "sugars": 0,
+      "saturated_fats": 8.42,
+      "salt": 221
+    }
+  },
+  {
+    "id": "2262073",
+    "name": "Burro di sesamo, cremoso",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 19.7,
+      "carbs": 14.2,
+      "fats": 62.4,
+      "sugars": 0,
+      "saturated_fats": 8.97,
+      "salt": 63.6
+    }
+  },
+  {
+    "id": "2262074",
+    "name": "Burro di mandorle, cremoso",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 20.8,
+      "carbs": 21.2,
+      "fats": 53,
+      "sugars": 0,
+      "saturated_fats": 4.25,
+      "salt": 0.996
+    }
+  },
+  {
+    "id": "2262075",
+    "name": "Semi di lino, terra",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 18,
+      "carbs": 34.4,
+      "fats": 37.3,
+      "sugars": 0,
+      "saturated_fats": 3.28,
+      "salt": 36.7
+    }
+  },
+  {
+    "id": "2346384",
+    "name": "Cottage di formaggio, grasso pieno, grande o piccola cagliata",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 11.6,
+      "carbs": 4.6,
+      "fats": 4.22,
+      "sugars": 0,
+      "saturated_fats": 2.6,
+      "salt": 350
+    }
+  },
+  {
+    "id": "2346385",
+    "name": "Crema di formaggio, grasso pieno, blocco",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 5.79,
+      "carbs": 4.56,
+      "fats": 33.5,
+      "sugars": 0,
+      "saturated_fats": 19.7,
+      "salt": 368
+    }
+  },
+  {
+    "id": "2346386",
+    "name": "Crema, pesante",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.02,
+      "carbs": 3.8,
+      "fats": 35.6,
+      "sugars": 0,
+      "saturated_fats": 20.4,
+      "salt": 20.6
+    }
+  },
+  {
+    "id": "2346387",
+    "name": "Crema, aspro, grasso pieno",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 3.07,
+      "carbs": 5.56,
+      "fats": 18,
+      "sugars": 0,
+      "saturated_fats": 10.7,
+      "salt": 50
+    }
+  },
+  {
+    "id": "2346388",
+    "name": "Lattuga, iceberg, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.742,
+      "carbs": 3.37,
+      "fats": 0.074,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 16.1
+    }
+  },
+  {
+    "id": "2346389",
+    "name": "Lattuga, romana, verde, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.977,
+      "carbs": 4.06,
+      "fats": 0.071,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 23
+    }
+  },
+  {
+    "id": "2346390",
+    "name": "Lattuga, foglia, rosso, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.883,
+      "carbs": 3.26,
+      "fats": 0.106,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 24.9
+    }
+  },
+  {
+    "id": "2346391",
+    "name": "Lattuga, foglia, verde, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.09,
+      "carbs": 4.07,
+      "fats": 0.156,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 28.9
+    }
+  },
+  {
+    "id": "2346392",
+    "name": "Dadi, pinoli, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 15.7,
+      "carbs": 18.6,
+      "fats": 61.3,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2346393",
+    "name": "Noci, mandorle, intero, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 21.5,
+      "carbs": 20,
+      "fats": 51.1,
+      "sugars": 0,
+      "saturated_fats": 3.78,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2346394",
+    "name": "Noci, noci, inglese, metà, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 14.6,
+      "carbs": 10.9,
+      "fats": 69.7,
+      "sugars": 0,
+      "saturated_fats": 6.05,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2346395",
+    "name": "Noci, noci pecan, metà, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 9.96,
+      "carbs": 12.7,
+      "fats": 73.3,
+      "sugars": 0,
+      "saturated_fats": 6.46,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2346396",
+    "name": "Avena, grano intero, arrotolato, vecchio stile",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 13.5,
+      "carbs": 68.7,
+      "fats": 5.89,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.668
+    }
+  },
+  {
+    "id": "2346397",
+    "name": "Avena, grano intero, taglio in acciaio",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 12.5,
+      "carbs": 69.8,
+      "fats": 5.8,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.311
+    }
+  },
+  {
+    "id": "2346398",
+    "name": "Ananas, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.461,
+      "carbs": 14.1,
+      "fats": 0.211,
+      "sugars": 11.4,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2346399",
+    "name": "Ciliegie, dolce, rosso scuro, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.04,
+      "carbs": 16.2,
+      "fats": 0.192,
+      "sugars": 13.9,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2346400",
+    "name": "Fagioli, snap, verde, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.97,
+      "carbs": 7.41,
+      "fats": 0.275,
+      "sugars": 2.33,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2346401",
+    "name": "Patate, ruggine, senza pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.27,
+      "carbs": 17.8,
+      "fats": 0.36,
+      "sugars": 0.526,
+      "saturated_fats": 0,
+      "salt": 2.74
+    }
+  },
+  {
+    "id": "2346402",
+    "name": "Patate, rosso, senza pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.06,
+      "carbs": 16.3,
+      "fats": 0.248,
+      "sugars": 0.664,
+      "saturated_fats": 0,
+      "salt": 2.86
+    }
+  },
+  {
+    "id": "2346403",
+    "name": "Patate, oro, senza pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.81,
+      "carbs": 16,
+      "fats": 0.264,
+      "sugars": 0.645,
+      "saturated_fats": 0,
+      "salt": 2.24
+    }
+  },
+  {
+    "id": "2346404",
+    "name": "Patate dolci, carne arancione, senza pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.58,
+      "carbs": 17.3,
+      "fats": 0.375,
+      "sugars": 6.06,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2346405",
+    "name": "Sedano, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.492,
+      "carbs": 3.32,
+      "fats": 0.162,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 97.2
+    }
+  },
+  {
+    "id": "2346406",
+    "name": "Cetriolo, con buccia, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.625,
+      "carbs": 2.95,
+      "fats": 0.178,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 1.52
+    }
+  },
+  {
+    "id": "2346407",
+    "name": "Cavolo, verde, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.961,
+      "carbs": 6.38,
+      "fats": 0.228,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 16.1
+    }
+  },
+  {
+    "id": "2346408",
+    "name": "Cavolo, rosso, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.24,
+      "carbs": 6.79,
+      "fats": 0.214,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 11.7
+    }
+  },
+  {
+    "id": "2346409",
+    "name": "Fragole, crude",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.641,
+      "carbs": 7.96,
+      "fats": 0.22,
+      "sugars": 4.86,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2346410",
+    "name": "Lamponi, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.01,
+      "carbs": 12.9,
+      "fats": 0.188,
+      "sugars": 2.68,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2346411",
+    "name": "Mirtilli, crudi",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.703,
+      "carbs": 14.6,
+      "fats": 0.306,
+      "sugars": 9.36,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2346412",
+    "name": "Uva, rosso, senza semi, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.914,
+      "carbs": 20.2,
+      "fats": 0.164,
+      "sugars": 17.3,
+      "saturated_fats": 0,
+      "salt": 7
+    }
+  },
+  {
+    "id": "2346413",
+    "name": "Uva, verde, senza semi, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.899,
+      "carbs": 18.6,
+      "fats": 0.232,
+      "sugars": 16.1,
+      "saturated_fats": 0,
+      "salt": 3.17
+    }
+  },
+  {
+    "id": "2346414",
+    "name": "Salude di mele, non zuccherato, con aggiunta di vitamina C",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.273,
+      "carbs": 12.3,
+      "fats": 0.162,
+      "sugars": 9.66,
+      "saturated_fats": 0,
+      "salt": 0.504
+    }
+  },
+  {
+    "id": "2512371",
+    "name": "Farina, amaranto",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 13.2,
+      "carbs": 68.8,
+      "fats": 6.24,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2512372",
+    "name": "Farina, quinoa",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 11.9,
+      "carbs": 69.5,
+      "fats": 6.6,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 6.32
+    }
+  },
+  {
+    "id": "2512373",
+    "name": "Farina, sorgo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 8.27,
+      "carbs": 77.4,
+      "fats": 3.59,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2512374",
+    "name": "Farina, grano saraceno",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 8.88,
+      "carbs": 75,
+      "fats": 2.48,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2512375",
+    "name": "Farina, segale",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 8.4,
+      "carbs": 77.2,
+      "fats": 1.91,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2512376",
+    "name": "Farina, orzo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 8.72,
+      "carbs": 77.4,
+      "fats": 2.45,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 20.3
+    }
+  },
+  {
+    "id": "2512377",
+    "name": "Farina, manioca",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.918,
+      "carbs": 87.3,
+      "fats": 0.494,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 13.1
+    }
+  },
+  {
+    "id": "2512378",
+    "name": "Grano saraceno, grano intero",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 11.1,
+      "carbs": 71.1,
+      "fats": 3.04,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2512379",
+    "name": "Miglio, grano intero",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 10,
+      "carbs": 74.4,
+      "fats": 4.19,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2512380",
+    "name": "Riso, marrone, grano lungo, non arricchito, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 7.25,
+      "carbs": 76.7,
+      "fats": 3.31,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2512381",
+    "name": "Riso, bianco, grano lungo, non arricchito, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 7.04,
+      "carbs": 80.3,
+      "fats": 1.03,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.462
+    }
+  },
+  {
+    "id": "2514743",
+    "name": "Carne di manzo, macinata, 90% di carne magra / 10% di grasso, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 18.2,
+      "carbs": 0,
+      "fats": 12.8,
+      "sugars": 0,
+      "saturated_fats": 5.05,
+      "salt": 61.6
+    }
+  },
+  {
+    "id": "2514744",
+    "name": "Carne di manzo, macinata, 80% di carne magra / 20% di grasso, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 17.5,
+      "carbs": 0,
+      "fats": 19.4,
+      "sugars": 0,
+      "saturated_fats": 6.84,
+      "salt": 54.9
+    }
+  },
+  {
+    "id": "2514745",
+    "name": "Maiale, macinato, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 17.8,
+      "carbs": 0,
+      "fats": 17.5,
+      "sugars": 0,
+      "saturated_fats": 6.28,
+      "salt": 53.6
+    }
+  },
+  {
+    "id": "2514746",
+    "name": "Pollo, macinato, con additivi, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 17.9,
+      "carbs": 0,
+      "fats": 7.16,
+      "sugars": 0,
+      "saturated_fats": 1.56,
+      "salt": 63
+    }
+  },
+  {
+    "id": "2514747",
+    "name": "Tacchino macinato, 93% magro/ 7% grasso, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 17.3,
+      "carbs": 0,
+      "fats": 9.59,
+      "sugars": 0,
+      "saturated_fats": 2.26,
+      "salt": 80.2
+    }
+  },
+  {
+    "id": "2515373",
+    "name": "Nuts, brasilnuts, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 15,
+      "carbs": 21.6,
+      "fats": 57.4,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2515374",
+    "name": "Noci, anacardi, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 17.4,
+      "carbs": 36.3,
+      "fats": 38.9,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 4.76
+    }
+  },
+  {
+    "id": "2515375",
+    "name": "Dadi, nocciole o filoni, grezzo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 13.5,
+      "carbs": 26.5,
+      "fats": 53.5,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2515376",
+    "name": "Peanuts, crude",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 23.2,
+      "carbs": 26.5,
+      "fats": 43.3,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 1.49
+    }
+  },
+  {
+    "id": "2515377",
+    "name": "Farina, castagna",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 5.29,
+      "carbs": 80.5,
+      "fats": 4.64,
+      "sugars": 0,
+      "saturated_fats": 0.689,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2515378",
+    "name": "Nuts, macadamia dadi, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 7.79,
+      "carbs": 24.1,
+      "fats": 64.9,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2515379",
+    "name": "Noci, noci a pistacchio, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 20.5,
+      "carbs": 27.7,
+      "fats": 45,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2515380",
+    "name": "Semi, semi di zucca (pepitas), crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 29.9,
+      "carbs": 18.7,
+      "fats": 40,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2515381",
+    "name": "Semi, semi di girasole, kernel, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 18.9,
+      "carbs": 24.5,
+      "fats": 48.4,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2515382",
+    "name": "Farina, cocco",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 16.1,
+      "carbs": 58.9,
+      "fats": 15.3,
+      "sugars": 0,
+      "saturated_fats": 14,
+      "salt": 46.9
+    }
+  },
+  {
+    "id": "2644281",
+    "name": "Fagioli, cannellini, asciutti",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 21.6,
+      "carbs": 59.8,
+      "fats": 2.2,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2644282",
+    "name": "Ceci, (fagioli di garbanzo, grammo del Bengala), asciutto",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 21.3,
+      "carbs": 60.4,
+      "fats": 6.27,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 8.78
+    }
+  },
+  {
+    "id": "2644283",
+    "name": "Lentili, asciutti",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 23.6,
+      "carbs": 62.2,
+      "fats": 1.92,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2644284",
+    "name": "Blackeye pisello, asciutto",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 21.2,
+      "carbs": 61.8,
+      "fats": 2.42,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 3.46
+    }
+  },
+  {
+    "id": "2644285",
+    "name": "Fagioli, nero, in scatola, sodio aggiunto, drenato e sciacquato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 6.91,
+      "carbs": 19.8,
+      "fats": 1.27,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 218
+    }
+  },
+  {
+    "id": "2644286",
+    "name": "Fagioli, marina, in scatola, sodio aggiunto, drenato e sciacquato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 6.57,
+      "carbs": 20,
+      "fats": 1.4,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 190
+    }
+  },
+  {
+    "id": "2644287",
+    "name": "Fagioli, cannellini, in scatola, sodio aggiunti, drenati e sciacquati",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 7.41,
+      "carbs": 18.8,
+      "fats": 1.17,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 164
+    }
+  },
+  {
+    "id": "2644288",
+    "name": "Ceci (fagioli di garbanzo, grammo del Bengala), in scatola, sodio aggiunti, drenati e sciacquati",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 7.02,
+      "carbs": 20.3,
+      "fats": 3.1,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 202
+    }
+  },
+  {
+    "id": "2644289",
+    "name": "Fagioli, reni, rosso scuro, in scatola, sodio aggiunto, zucchero aggiunto, drenato e sciacquato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 7.8,
+      "carbs": 21,
+      "fats": 1.26,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 172
+    }
+  },
+  {
+    "id": "2644290",
+    "name": "Fagioli, rene, rosso chiaro, in scatola, sodio aggiunto, zucchero aggiunto, drenato e sciacquato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 7.31,
+      "carbs": 21.4,
+      "fats": 1.3,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 158
+    }
+  },
+  {
+    "id": "2644291",
+    "name": "Piselli, verde, dolce, in scatola, sodio aggiunto, zucchero aggiunto, drenato e sciacquato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 4.73,
+      "carbs": 12.7,
+      "fats": 1.15,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 207
+    }
+  },
+  {
+    "id": "2644292",
+    "name": "Fagioli, pinto, in scatola, sodio aggiunto, drenato e sciacquato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 6.69,
+      "carbs": 19.6,
+      "fats": 1.27,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 202
+    }
+  },
+  {
+    "id": "2644293",
+    "name": "Pisello Blackeye, in scatola, sodio aggiunto, drenato e sciacquato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 6.92,
+      "carbs": 19.2,
+      "fats": 1.3,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 227
+    }
+  },
+  {
+    "id": "2644294",
+    "name": "Fagioli, grandi settentrionali, in scatola, sodio aggiunti, drenati e sciacquati",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 7.03,
+      "carbs": 19.3,
+      "fats": 1.27,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 223
+    }
+  },
+  {
+    "id": "2646168",
+    "name": "Maiale, lombo, disossati, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 21.1,
+      "carbs": 0,
+      "fats": 9.47,
+      "sugars": 0,
+      "saturated_fats": 3.28,
+      "salt": 40.2
+    }
+  },
+  {
+    "id": "2646169",
+    "name": "Maiale, lombo, filetto, disossato, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 21.6,
+      "carbs": 0,
+      "fats": 3.9,
+      "sugars": 0,
+      "saturated_fats": 0.866,
+      "salt": 41.4
+    }
+  },
+  {
+    "id": "2646170",
+    "name": "Pollo, seno, disossato, senza pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 22.5,
+      "carbs": 0,
+      "fats": 1.93,
+      "sugars": 0,
+      "saturated_fats": 0.349,
+      "salt": 65.8
+    }
+  },
+  {
+    "id": "2646171",
+    "name": "Pollo, coscia, disossato, senza pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 18.6,
+      "carbs": 0,
+      "fats": 7.92,
+      "sugars": 0,
+      "saturated_fats": 1.66,
+      "salt": 62.3
+    }
+  },
+  {
+    "id": "2646172",
+    "name": "Carne di manzo, ribeye, bistecca, disossato, scelta, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 18.7,
+      "carbs": 0,
+      "fats": 20,
+      "sugars": 0,
+      "saturated_fats": 7.97,
+      "salt": 42.5
+    }
+  },
+  {
+    "id": "2646173",
+    "name": "Carne di manzo, rotonda, top round, disossato, scelta, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 21.5,
+      "carbs": 0.852,
+      "fats": 5.7,
+      "sugars": 0,
+      "saturated_fats": 1.7,
+      "salt": 45.5
+    }
+  },
+  {
+    "id": "2646174",
+    "name": "Manzo, manzo, arrosto, disossato, scelta, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 18.4,
+      "carbs": 0,
+      "fats": 17.8,
+      "sugars": 0,
+      "saturated_fats": 6.34,
+      "salt": 48.4
+    }
+  },
+  {
+    "id": "2646175",
+    "name": "Carne di manzo, fianco, bistecca, disossato, scelta, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 20.1,
+      "carbs": 0,
+      "fats": 9.4,
+      "sugars": 0,
+      "saturated_fats": 3.55,
+      "salt": 51.3
+    }
+  },
+  {
+    "id": "2647437",
+    "name": "Yogurt, semplice, non grasso",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 4.23,
+      "carbs": 8.08,
+      "fats": 0.087,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 51.5
+    }
+  },
+  {
+    "id": "2647438",
+    "name": "Formaggio, Monterey Jack, solido",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 22.6,
+      "carbs": 1.9,
+      "fats": 32.6,
+      "sugars": 0,
+      "saturated_fats": 19.2,
+      "salt": 662
+    }
+  },
+  {
+    "id": "2647439",
+    "name": "Formaggio, folle di formaggio pastorizzato alimentare o prodotto, americano, single",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 15.6,
+      "carbs": 8.19,
+      "fats": 23.9,
+      "sugars": 0,
+      "saturated_fats": 13.7,
+      "salt": 1420
+    }
+  },
+  {
+    "id": "2647440",
+    "name": "Formaggio, Provolone, affettato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 23.5,
+      "carbs": 2.45,
+      "fats": 28.1,
+      "sugars": 0,
+      "saturated_fats": 16.2,
+      "salt": 601
+    }
+  },
+  {
+    "id": "2647441",
+    "name": "Formaggio, oaxaca, solido",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 22.1,
+      "carbs": 2.4,
+      "fats": 22.1,
+      "sugars": 0,
+      "saturated_fats": 12.7,
+      "salt": 734
+    }
+  },
+  {
+    "id": "2647442",
+    "name": "Formaggio, affresco di Queso, solido",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 18.9,
+      "carbs": 2.96,
+      "fats": 23.4,
+      "sugars": 0,
+      "saturated_fats": 14,
+      "salt": 626
+    }
+  },
+  {
+    "id": "2647443",
+    "name": "Formaggio, cotija, solido",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 23.8,
+      "carbs": 2.72,
+      "fats": 27.2,
+      "sugars": 0,
+      "saturated_fats": 15.9,
+      "salt": 1620
+    }
+  },
+  {
+    "id": "2684440",
+    "name": "Pesce, salmone, sockeye, selvaggio catturato, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 22.3,
+      "carbs": 0,
+      "fats": 4.94,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 53.3
+    }
+  },
+  {
+    "id": "2684441",
+    "name": "Pesce, salmone, Atlantico, fattoria allevato, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 20.3,
+      "carbs": 0,
+      "fats": 13.1,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 49.5
+    }
+  },
+  {
+    "id": "2684442",
+    "name": "Pesce, tilapia, fattoria allevata, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 19,
+      "carbs": 0,
+      "fats": 2.48,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 93.7
+    }
+  },
+  {
+    "id": "2684443",
+    "name": "Crostacei, gamberi, fattoria allevati, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 15.6,
+      "carbs": 0.485,
+      "fats": 0.801,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 475
+    }
+  },
+  {
+    "id": "2684444",
+    "name": "Pesce, merluzzo, atlantico, selvaggio catturato, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 16.1,
+      "carbs": 0,
+      "fats": 0.668,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 299
+    }
+  },
+  {
+    "id": "2684445",
+    "name": "Pesce, pesce gatto, fattoria allevata, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 16.5,
+      "carbs": 0,
+      "fats": 7.31,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 60.5
+    }
+  },
+  {
+    "id": "2684446",
+    "name": "Crostacei, granchio, nuoto blu, grumo, pastorizzato, refrigerato",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 18.6,
+      "carbs": 0,
+      "fats": 0.808,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 331
+    }
+  },
+  {
+    "id": "2685568",
+    "name": "Squash, estate, verde, zucchine, include pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.984,
+      "carbs": 0,
+      "fats": 0.205,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2685569",
+    "name": "Squash, estate, giallo, include pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.891,
+      "carbs": 0,
+      "fats": 0.135,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2685570",
+    "name": "Squash, inverno, butternut, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.15,
+      "carbs": 10.5,
+      "fats": 0.168,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2685571",
+    "name": "Squash, inverno, ghiande, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.25,
+      "carbs": 10.5,
+      "fats": 0.182,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2685572",
+    "name": "Cavolo, bok choy, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.02,
+      "carbs": 3.51,
+      "fats": 0.234,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 14.3
+    }
+  },
+  {
+    "id": "2685573",
+    "name": "Cavolfiore, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.64,
+      "carbs": 4.72,
+      "fats": 0.238,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 20
+    }
+  },
+  {
+    "id": "2685574",
+    "name": "Calco, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.97,
+      "carbs": 7.02,
+      "fats": 0.77,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 18.4
+    }
+  },
+  {
+    "id": "2685575",
+    "name": "Crouts di Bruxelles, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 3.98,
+      "carbs": 9.62,
+      "fats": 0.565,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 25.7
+    }
+  },
+  {
+    "id": "2685576",
+    "name": "Barbabietole, crude",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.69,
+      "carbs": 8.79,
+      "fats": 0.302,
+      "sugars": 5.1,
+      "saturated_fats": 0,
+      "salt": 112
+    }
+  },
+  {
+    "id": "2685577",
+    "name": "Melanzane, crude",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.852,
+      "carbs": 5.4,
+      "fats": 0.12,
+      "sugars": 2.35,
+      "saturated_fats": 0,
+      "salt": 0.442
+    }
+  },
+  {
+    "id": "2685578",
+    "name": "Pomodori, interi, in scatola, solidi e liquidi, con sale aggiunto",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.868,
+      "carbs": 4.29,
+      "fats": 0.206,
+      "sugars": 2.61,
+      "saturated_fats": 0,
+      "salt": 112
+    }
+  },
+  {
+    "id": "2685579",
+    "name": "Pomodoro, salsa, in scatola, con sale aggiunto",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.35,
+      "carbs": 6.33,
+      "fats": 0.382,
+      "sugars": 3.52,
+      "saturated_fats": 0,
+      "salt": 417
+    }
+  },
+  {
+    "id": "2685580",
+    "name": "Pomodoro, pasta, in scatola, senza sale aggiunto",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 4.23,
+      "carbs": 20.2,
+      "fats": 0.732,
+      "sugars": 11.7,
+      "saturated_fats": 0,
+      "salt": 61.2
+    }
+  },
+  {
+    "id": "2685581",
+    "name": "Pomodori, schiacciati, in scatola",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.44,
+      "carbs": 7.14,
+      "fats": 0.398,
+      "sugars": 3.74,
+      "saturated_fats": 0,
+      "salt": 140
+    }
+  },
+  {
+    "id": "2685582",
+    "name": "Pomodoro, purea, in scatola",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.58,
+      "carbs": 8.04,
+      "fats": 0.265,
+      "sugars": 4.31,
+      "saturated_fats": 0,
+      "salt": 29.4
+    }
+  },
+  {
+    "id": "2710815",
+    "name": "Albicocca, con pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.961,
+      "carbs": 10.2,
+      "fats": 0.405,
+      "sugars": 6.25,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710816",
+    "name": "Meloni, melata, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.531,
+      "carbs": 8.15,
+      "fats": 0.216,
+      "sugars": 7.03,
+      "saturated_fats": 0,
+      "salt": 21.2
+    }
+  },
+  {
+    "id": "2710817",
+    "name": "Platani, maturi, crudi",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.16,
+      "carbs": 31,
+      "fats": 0.893,
+      "sugars": 14.2,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710818",
+    "name": "Platani, sottosuolo, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.23,
+      "carbs": 33.6,
+      "fats": 0.685,
+      "sugars": 2.41,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710819",
+    "name": "Semi di chia, asciutti, crudi",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 17,
+      "carbs": 38.3,
+      "fats": 32.9,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710820",
+    "name": "Bulgur, asciutto, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 11.8,
+      "carbs": 75.9,
+      "fats": 2.42,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 2.18
+    }
+  },
+  {
+    "id": "2710821",
+    "name": "Riso selvatico, asciutto, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 12.8,
+      "carbs": 75.7,
+      "fats": 1.7,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 1.01
+    }
+  },
+  {
+    "id": "2710822",
+    "name": "Rucola, baby, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.65,
+      "carbs": 5.37,
+      "fats": 0.325,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 86.9
+    }
+  },
+  {
+    "id": "2710823",
+    "name": "Asparagi, verde, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.44,
+      "carbs": 5.1,
+      "fats": 0.216,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 2.46
+    }
+  },
+  {
+    "id": "2710824",
+    "name": "Avocado, Hass, sbucciato, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.81,
+      "carbs": 8.32,
+      "fats": 20.3,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710825",
+    "name": "Riso, nero, non arricchito, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 7.57,
+      "carbs": 77.2,
+      "fats": 3.44,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710826",
+    "name": "Mais, kernel dolci, gialli e bianchi, fresco, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 2.79,
+      "carbs": 14.7,
+      "fats": 1.63,
+      "sugars": 7.37,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710827",
+    "name": "Einkorn, grano, asciutto, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 15.1,
+      "carbs": 68.7,
+      "fats": 3.81,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710828",
+    "name": "Farro, perle, asciutto, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 12.6,
+      "carbs": 72.1,
+      "fats": 3.1,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.845
+    }
+  },
+  {
+    "id": "2710829",
+    "name": "Fonio, grano, asciutto, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 7.17,
+      "carbs": 81.3,
+      "fats": 1.69,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 2.97
+    }
+  },
+  {
+    "id": "2710830",
+    "name": "Khorasan, grano, secco, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 14.8,
+      "carbs": 71.8,
+      "fats": 2.8,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 3.94
+    }
+  },
+  {
+    "id": "2710831",
+    "name": "Kiwifruit (kiwi), verde, pelato, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.01,
+      "carbs": 13.8,
+      "fats": 0.64,
+      "sugars": 8.56,
+      "saturated_fats": 0,
+      "salt": 2.28
+    }
+  },
+  {
+    "id": "2710832",
+    "name": "Mandarino, senza semi, sbucciati, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.04,
+      "carbs": 13.4,
+      "fats": 0.458,
+      "sugars": 9.12,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710833",
+    "name": "Mango, Tommy Atkins, sbucciato, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.562,
+      "carbs": 15.3,
+      "fats": 0.572,
+      "sugars": 10.7,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710834",
+    "name": "Mango, Ataulfo, sbucciato, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.688,
+      "carbs": 17.4,
+      "fats": 0.681,
+      "sugars": 11.1,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710835",
+    "name": "Farina di mais, masa Harina, bianca o gialla, asciutta, cruda",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 7.56,
+      "carbs": 76.7,
+      "fats": 4.34,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 2.73
+    }
+  },
+  {
+    "id": "2710836",
+    "name": "Pera, anjou, verde, con pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.312,
+      "carbs": 14.8,
+      "fats": 0.371,
+      "sugars": 7.8,
+      "saturated_fats": 0,
+      "salt": 0.398
+    }
+  },
+  {
+    "id": "2710837",
+    "name": "Prugna, nero, con pelle, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 0.578,
+      "carbs": 13.5,
+      "fats": 0.282,
+      "sugars": 7.96,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710838",
+    "name": "Riso, rosso, non arricchito, asciutto, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 8.56,
+      "carbs": 76.2,
+      "fats": 3.44,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.438
+    }
+  },
+  {
+    "id": "2710839",
+    "name": "Sorghum crusca, bianco, non arricchito, asciutto, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 11.2,
+      "carbs": 68.7,
+      "fats": 9.26,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 2.92
+    }
+  },
+  {
+    "id": "2710840",
+    "name": "Farina di sorgo, bianca, perlata, non arricchita, asciutta, cruda",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 10.2,
+      "carbs": 73.5,
+      "fats": 3.24,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710841",
+    "name": "Sorgo Grano, bianco, perle, non arricchito, asciutto, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 10.2,
+      "carbs": 74.9,
+      "fats": 3.26,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  },
+  {
+    "id": "2710842",
+    "name": "Sorgo, grano intero, bianco, asciutto, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 10.1,
+      "carbs": 73.6,
+      "fats": 4.22,
+      "sugars": 0,
+      "saturated_fats": 0,
+      "salt": 0.329
+    }
+  },
+  {
+    "id": "2710843",
+    "name": "Plantains, troppo maturo, crudo",
+    "brand": "Alimento generico",
+    "quantity": 100,
+    "unit": "g",
+    "calories": 0,
+    "nutrition": {
+      "protein": 1.17,
+      "carbs": 29.2,
+      "fats": 0.99,
+      "sugars": 19.2,
+      "saturated_fats": 0,
+      "salt": 0
+    }
+  }
+]
