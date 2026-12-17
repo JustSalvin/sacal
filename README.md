@@ -14,7 +14,10 @@ See [Vite Configuration Reference](https://vite.dev/config/).
 
 ```sh
 npm install
+cp .env.example .env
 ```
+
+Then set `VITE_USDA_API_KEY` in `.env` to your [USDA FoodData Central API key](https://fdc.nal.usda.gov/api-key-signup).
 
 ### Compile and Hot-Reload for Development
 
